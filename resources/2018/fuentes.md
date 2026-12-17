@@ -1984,8 +1984,8 @@ f6f1fffee3cbed955fbadd6aa73b8f1e20d7e280bc307899a0c78708bb56797d
 4b4f16d17f8de7566d50eb45a370dd8d055427addeae24755ef695d67f58b200
 ```
 
-- No se publicó la foto ni su texto: no consta de quién es el manuscrito y el
-  repositorio es público. Queda pendiente de decisión del propietario.
+- En este lote no se publicó la foto ni su texto, porque no consta de quién es
+  el manuscrito. Se publicó el 2026-12-17: ver «Lote 2026-12-17».
 
 ### Duplicados, material ya transcrito y fuera de alcance
 
@@ -2107,3 +2107,56 @@ agregaba o cambiaba respecto de `Unidad_V.pdf`:
   la palabra que empieza con «qu»; se marca en la nota sin completarla.
 - Pendiente externo (registrado en la cola de transcripción): derechos del
   apunte de SQL y la publicación del borrador manuscrito.
+
+## Lote 2026-12-17: borrador manuscrito del ejercicio 8
+
+Revisión realizada el 2026-12-17 en la rama
+`claude/transcribir-gestion-de-datos-borrador-diagrama-de-vehiculos`, a partir
+de la política de publicación del propietario del 2026-12-15: el material de
+estudiantes se publica y, si no consta el autor, se indica «autor no
+identificado».
+
+### Original transcrito
+
+- Ruta dentro de OneDrive: `2018/WhatsApp Image 2018-04-10 at 19.53.35.jpeg`.
+- Formato: una fotografía JPEG de 1040 × 584 píxeles, ya orientada según sus
+  metadatos, de una hoja cuadriculada de cuaderno.
+- Autoría y año: autor no identificado. 2018, por el nombre del archivo y por la
+  fecha de edición de sus metadatos (2018-04-10).
+- Tamaño materializado: 75503 bytes.
+- SHA-256:
+
+```text
+4b4f16d17f8de7566d50eb45a370dd8d055427addeae24755ef695d67f58b200
+```
+
+- Transcripción:
+  [notes/2018/practica/modelo-entidad-relacion-ejercicio-8-borrador-manuscrito.md](../../notes/2018/practica/modelo-entidad-relacion-ejercicio-8-borrador-manuscrito.md).
+- Figura: `er-tp-borrador-ejercicio-8-vehiculos.png`, recorte de 730 × 478
+  píxeles de la hoja (desde el punto 198, 0 de la imagen orientada), sin
+  retoques ni metadatos. Quedan fuera la otra hoja, el piso y la persona que se
+  ven alrededor. La fotografía completa no se publica.
+
+### Método y cobertura de la revisión
+
+- Lectura visual de la imagen y de recortes ampliados, por un modelo con visión
+  y sin revisión humana. Tesseract en español, usado solo como control, no
+  reconoció la letra manuscrita.
+- Contenido: 1 diagrama (2 entidades recuadradas, 12 atributos de VEHICULOS, 4
+  entidades con 7 atributos en total y 1 nota de consideraciones), sin resolver
+  ni completar. La relación con el ejercicio 8 de la guía se infiere de las
+  entidades dibujadas.
+
+### Controles de fidelidad y formato
+
+- La nota y la guía enlazada pasaron `mdformat` con las extensiones `gfm` y
+  `myst`, `markdownlint-cli2` con la configuración compartida de transcripción y
+  `check.py --base origin/main`. No tienen matemática.
+
+### Erratas y pendientes
+
+- Se conservan «COMPAÑIA», «VEHICULOS», «OMNIBUS» y «Solo» sin tilde, y el punto
+  de «capacidad de tanque.».
+- Ilegible: en el borde superior, el rótulo recuadrado cortado por la fotografía
+  y las dos marcas encerradas en círculos. No se completaron.
+- Lectura con reserva: «cilindrado» (la última vocal podría ser una «a»).
