@@ -11,6 +11,7 @@ Material relacionado:
 
 - [Resolución en borrador de la guía (Lucidchart)](modelo-entidad-relacion-guia-de-tp-borrador.md).
 - [Diagramas del ejercicio 4 (Lucidchart)](modelo-entidad-relacion-ejercicio-4-diagramas.md).
+- [Borrador manuscrito del ejercicio 8](modelo-entidad-relacion-ejercicio-8-borrador-manuscrito.md).
 
 <!-- Fuente: Guia de TP 2018 - Unidad 2.pdf, página 1. -->
 
